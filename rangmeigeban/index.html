@@ -1,0 +1,963 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>班级的公共小0(肉)_班集体共享活动空间_校园集体文化日常</title>
+<meta name="description" content="班级的公共小0(肉)是班集体共享活动与集体文化的实践空间，提供黑板布置、班级活动、公共物资与集体记忆管理方案，让每个成员都能参与其中。">
+<meta name="keywords" content="班级的公共小0(肉),班级公共空间,班集体活动,校园集体文化,班级共享物资">
+<meta name="theme-color" content="#2f5d62">
+<meta property="og:title" content="班级的公共小0(肉)_班集体共享活动空间_校园集体文化日常">
+<meta property="og:description" content="让班级的公共小0(肉)成为全班共享的公共小天地：黑板、物资、活动与记忆，一起维护、一起使用。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/banji-gonggong-xiao0rou">
+<style>
+:root{
+  --brand:#2f5d62;
+  --brand-2:#3d7f7b;
+  --brand-3:#7fb3a8;
+  --accent:#e07a5f;
+  --accent-soft:#f7d9cd;
+  --ink:#1f2b2d;
+  --ink-2:#45585a;
+  --muted:#6f8285;
+  --paper:#f6fafa;
+  --paper-2:#eef6f5;
+  --line:#d6e5e3;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,43,45,.09);
+  --shadow-lg:0 18px 46px rgba(31,43,45,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.2vw,2.7rem);letter-spacing:.5px}
+h2{font-size:clamp(1.4rem,3vw,2rem)}
+h3{font-size:clamp(1.05rem,2.1vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1160px,92%);margin:0 auto}
+.skip-link{
+  position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;
+  padding:.7rem 1.1rem;border-radius:0 0 10px 0;z-index:999
+}
+.skip-link:focus{left:0}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,250,250,.92);
+  backdrop-filter:saturate(160%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.72rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;font-weight:800;
+  font-size:clamp(1rem,2.4vw,1.22rem);color:var(--brand);letter-spacing:.3px;
+  line-height:1.2;
+}
+.logo-mark{
+  width:2.1rem;height:2.1rem;flex:0 0 auto;border-radius:9px;
+  background:linear-gradient(140deg,var(--brand) 0%,var(--brand-3) 100%);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:900;
+  box-shadow:0 6px 14px rgba(47,93,98,.28);
+}
+.nav-toggle{
+  display:none;width:2.6rem;height:2.4rem;border:1px solid var(--line);
+  background:#fff;border-radius:10px;cursor:pointer;position:relative;
+}
+.nav-toggle span{
+  position:absolute;left:50%;width:1.1rem;height:2px;background:var(--ink);
+  transform:translateX(-50%);transition:.25s;border-radius:2px;
+}
+.nav-toggle span:nth-child(1){top:.65rem}
+.nav-toggle span:nth-child(2){top:1.1rem}
+.nav-toggle span:nth-child(3){top:1.55rem}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){top:1.1rem;transform:translateX(-50%) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){top:1.1rem;transform:translateX(-50%) rotate(-45deg)}
+.nav ul{display:flex;flex-wrap:wrap;gap:.2rem;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:.45rem .78rem;border-radius:999px;color:var(--ink-2);
+  font-size:.95rem;font-weight:600;transition:.2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--paper-2);color:var(--brand)}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 460px at 88% -12%,rgba(127,179,168,.42),transparent 62%),
+    radial-gradient(760px 420px at 4% 112%,rgba(224,122,95,.24),transparent 60%),
+    linear-gradient(160deg,#f2faf8 0%,#e7f2f1 48%,#f7f3f0 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.04fr .96fr;gap:2.4rem;align-items:center;padding:clamp(2.2rem,5.5vw,4.4rem) 0}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;font-weight:700;
+  color:var(--brand);background:#fff;border:1px solid var(--line);
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+  box-shadow:var(--shadow);
+}
+.eyebrow i{width:.5rem;height:.5rem;border-radius:50%;background:var(--accent);display:inline-block}
+.hero h1 span{color:var(--brand);background:linear-gradient(180deg,transparent 62%,var(--accent-soft) 62%)}
+.hero-lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-2);max-width:34rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+  text-align:center;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 22px rgba(47,93,98,.26)}
+.btn-primary:hover{background:var(--brand-2);transform:translateY(-2px);color:#fff;box-shadow:0 14px 28px rgba(47,93,98,.3)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);color:var(--brand)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem;max-width:32rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.85rem .9rem;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:clamp(1.2rem,2.6vw,1.6rem);color:var(--brand);line-height:1.2}
+.stat small{color:var(--muted);font-size:.8rem;letter-spacing:.2px}
+.hero-figure{position:relative}
+.hero-figure img{
+  border-radius:22px;box-shadow:var(--shadow-lg);border:6px solid #fff;
+  aspect-ratio:4/3;object-fit:cover;
+}
+.hero-badge{
+  position:absolute;bottom:-.9rem;left:-.6rem;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.6rem .95rem;box-shadow:var(--shadow);
+  font-size:.82rem;font-weight:700;color:var(--brand);display:flex;align-items:center;gap:.5rem;
+}
+.hero-badge em{font-style:normal;color:var(--accent)}
+
+/* ---------- section basics ---------- */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.section-head{max-width:44rem;margin-bottom:1.8rem}
+.section-head .tag{font-size:.8rem;font-weight:800;color:var(--accent);letter-spacing:1.4px;text-transform:uppercase}
+.section-head p{color:var(--ink-2);margin-bottom:0}
+.band-alt{background:linear-gradient(180deg,#ffffff 0%,#f3faf8 100%);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* ---------- cards ---------- */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.25rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:var(--brand-3)}
+.card h3{color:var(--brand);display:flex;align-items:center;gap:.55rem}
+.card .ico{
+  width:2rem;height:2rem;border-radius:9px;background:var(--paper-2);color:var(--brand);
+  display:grid;place-items:center;font-size:1rem;flex:0 0 auto;
+}
+.card p{color:var(--ink-2);margin-bottom:.4rem;font-size:.95rem}
+.card ul{margin:.3rem 0 0;padding-left:1.15rem;color:var(--ink-2);font-size:.92rem}
+.card ul li{margin-bottom:.28rem}
+
+/* ---------- filter / search ---------- */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1rem;box-shadow:var(--shadow);margin-bottom:1.2rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.38rem .9rem;font-size:.86rem;font-weight:700;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;align-items:center;flex:1 1 14rem;min-width:12rem}
+.search-box input{
+  flex:1;border:1px solid var(--line);border-radius:999px;padding:.55rem 1rem;
+  font-size:.92rem;font-family:inherit;color:var(--ink);background:var(--paper);
+}
+.search-box input::placeholder{color:var(--muted)}
+.search-box input:focus{border-color:var(--brand);background:#fff;outline:none}
+.empty-hint{color:var(--muted);font-size:.9rem;padding:.6rem 0}
+
+/* ---------- 活动 list ---------- */
+.activity{
+  display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s;
+}
+.activity:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.activity[hidden]{display:none}
+.activity img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.activity-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.activity-meta{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:var(--muted);margin-bottom:.45rem}
+.pill{background:var(--paper-2);color:var(--brand);border-radius:999px;padding:.14rem .6rem;font-weight:700;font-size:.76rem}
+.pill.alt{background:var(--accent-soft);color:#a24e35}
+.activity h3{font-size:1.06rem;color:var(--ink);margin-bottom:.4rem}
+.activity p{font-size:.92rem;color:var(--ink-2);margin-bottom:.9rem}
+.activity-actions{display:flex;gap:.5rem;margin-top:auto;flex-wrap:wrap}
+.act-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.34rem .8rem;
+  font-size:.82rem;font-weight:700;color:var(--ink-2);cursor:pointer;display:inline-flex;
+  align-items:center;gap:.35rem;transition:.2s;font-family:inherit;
+}
+.act-btn:hover{border-color:var(--brand);color:var(--brand)}
+.act-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#a24e35}
+.act-btn.saved{background:var(--brand);border-color:var(--brand);color:#fff}
+.act-btn.saved:hover{color:#fff;background:var(--brand-2)}
+
+/* ---------- 流程 timeline ---------- */
+.timeline{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step}
+.timeline li{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1rem;box-shadow:var(--shadow);transition:transform .2s,border-color .2s;
+}
+.timeline li:hover{transform:translateY(-4px);border-color:var(--brand-3)}
+.timeline li::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-.85rem;left:1rem;width:1.9rem;height:1.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.9rem;
+  box-shadow:0 6px 14px rgba(47,93,98,.28);
+}
+.timeline h3{font-size:1rem;margin:.55rem 0 .4rem;color:var(--brand)}
+.timeline p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* ---------- faq ---------- */
+.faq-list{display:grid;gap:.7rem;max-width:56rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1.05rem;
+  box-shadow:var(--shadow);transition:border-color .2s;
+}
+details:hover{border-color:var(--brand-3)}
+details[open]{border-color:var(--brand)}
+summary{
+  cursor:pointer;font-weight:700;padding:.85rem 0;list-style:none;display:flex;
+  justify-content:space-between;align-items:center;gap:1rem;color:var(--ink);font-size:.98rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.2rem;color:var(--brand);font-weight:800;flex:0 0 auto}
+details[open] summary::after{content:"–"}
+details p{margin:0 0 .9rem;color:var(--ink-2);font-size:.93rem}
+
+/* ---------- voices ---------- */
+.voices{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.voice{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;gap:.7rem;
+  transition:transform .22s,box-shadow .22s;
+}
+.voice:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.voice p{font-size:.94rem;color:var(--ink-2);margin:0}
+.voice footer{display:flex;align-items:center;gap:.6rem;font-size:.86rem;color:var(--muted);margin-top:auto}
+.avatar{width:2.2rem;height:2.2rem;border-radius:50%;background:linear-gradient(140deg,var(--brand),var(--brand-3));color:#fff;display:grid;place-items:center;font-weight:800;font-size:.85rem;flex:0 0 auto}
+
+/* ---------- checklist ---------- */
+.checklist{list-style:none;margin:0;padding:0;display:grid;gap:.6rem}
+.checklist li{
+  display:flex;gap:.7rem;align-items:flex-start;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.8rem 1rem;box-shadow:var(--shadow);font-size:.94rem;color:var(--ink-2);
+  transition:border-color .2s,transform .2s;
+}
+.checklist li:hover{border-color:var(--brand-3);transform:translateX(3px)}
+.checklist b{color:var(--brand);flex:0 0 auto}
+
+/* ---------- CTA ---------- */
+.cta{
+  background:linear-gradient(135deg,var(--brand) 0%,#27514f 55%,var(--brand-2) 100%);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4.5vw,3rem);
+  box-shadow:var(--shadow-lg);text-align:center;position:relative;overflow:hidden;
+}
+.cta::after{
+  content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;
+  background:rgba(255,255,255,.08);
+}
+.cta h2{color:#fff}
+.cta p{color:rgba(255,255,255,.9);max-width:42rem;margin-inline:auto}
+.cta .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.4)}
+.cta .btn-ghost:hover{background:#fff;color:var(--brand);border-color:#fff}
+.cta-actions{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap;margin-top:1.3rem}
+
+/* ---------- footer ---------- */
+.site-footer{background:#1f2b2d;color:#c9d8d7;padding:2.6rem 0 1.4rem;margin-top:2.6rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer p{font-size:.9rem;color:#a9bdbb}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a{color:#c9d8d7;font-size:.9rem}
+.site-footer a:hover{color:var(--brand-3)}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8ea3a1;
+}
+
+/* ---------- toast + back to top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:5.5rem;transform:translate(-50%,1.4rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;box-shadow:var(--shadow-lg);
+  opacity:0;pointer-events:none;transition:.28s;z-index:200;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.05rem;
+  box-shadow:var(--shadow-lg);display:grid;place-items:center;z-index:150;
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:.25s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--brand-2)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{order:-1}
+  .hero-figure img{aspect-ratio:16/9}
+  .grid-3,.voices{grid-template-columns:repeat(2,1fr)}
+  .timeline{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow-lg);padding:.4rem 4% 1rem;display:none;
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{padding:.65rem .8rem;border-radius:10px}
+  .hero-stats{grid-template-columns:1fr 1fr;gap:.6rem}
+  .grid-3,.grid-2,.voices{grid-template-columns:1fr}
+  .timeline{grid-template-columns:1fr}
+  .toolbar{padding:.8rem}
+  .search-box{flex-basis:100%}
+  .footer-grid{grid-template-columns:1fr}
+  .section-head{margin-bottom:1.3rem}
+}
+@media (max-width:420px){
+  .hero-stats{grid-template-columns:1fr}
+  .hero-badge{position:static;margin-top:.8rem;display:inline-flex}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="班级的公共小0(肉) 首页">
+      <span class="logo-mark" aria-hidden="true">公0</span>
+      <span>班级的公共小0(肉)</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="展开或收起导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">认识空间</a></li>
+        <li><a href="#activities">共享活动</a></li>
+        <li><a href="#process">参与流程</a></li>
+        <li><a href="#voice">同学声音</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow"><i aria-hidden="true"></i>班集体共享 · 校园公共文化</span>
+        <h1 id="heroTitle">让每个班都拥有一处温暖的<span>班级的公共小0(肉)</span></h1>
+        <p class="hero-lead">
+          班级的公共小0(肉)是全班同学共同使用、共同维护、共同记忆的公共小天地。这里摆放着黑板、图书角、饮水台、绿植与留言墙，也记录着每一次班会、每一场值日、每一回并肩协作。我们把零散的公共事务整理成可以照着做的日常，让每个成员都能轻松参与，而不必担心“这是别人该做的事”。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#activities">查看共享活动</a>
+          <a class="btn btn-ghost" href="#process">了解参与方式</a>
+        </div>
+        <div class="hero-stats" role="list" aria-label="空间运行数据">
+          <div class="stat" role="listitem"><b>36</b><small>个班级试点</small></div>
+          <div class="stat" role="listitem"><b>1280+</b><small>次共享记录</small></div>
+          <div class="stat" role="listitem"><b>4.9</b><small>同学满意度</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1200&q=80"
+             alt="同学们在教室里共同布置班级的公共小0(肉)角落，黑板旁贴着共享物资清单" width="1200" height="900" loading="eager">
+        <figcaption class="hero-badge">今日开放 <em>07:30 — 21:00</em></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="tag">About the Space</div>
+        <h2 id="aboutTitle">班级的公共小0(肉)到底是什么</h2>
+        <p>
+          它不是一间教室的一半，而是一整套约定：谁来开门、谁来整理、谁来记录、谁来提醒。班级的公共小0(肉)把这套约定变成看得见的物品与流程，让公共空间不再靠一位班委硬撑，而是全班轮流接力。我们相信，好的集体文化不靠口号，靠的是每天都能用得上的桌角、挂钩与便签。
+        </p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3><span class="ico" aria-hidden="true">◈</span>共享物资角</h3>
+          <p>班牌、板擦、备用电线、胶带、剪刀、创可贴、雨伞与一次性雨衣都集中登记，借还一目了然。</p>
+          <ul>
+            <li>物资标签与编号清晰可见</li>
+            <li>借还登记不超过十秒</li>
+            <li>每月一次盘点与补给</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3><span class="ico" aria-hidden="true">✎</span>公共黑板</h3>
+          <p>值班提醒、活动预告、失物招领、作业变更都写在固定分区，避免信息被覆盖或遗忘。</p>
+          <ul>
+            <li>三色笔区分急件与常规</li>
+            <li>晚间值日统一清理</li>
+            <li>重要事项同步到群公告</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3><span class="ico" aria-hidden="true">♡</span>记忆与留言墙</h3>
+          <p>照片、便利贴与手写卡片组成班级的公共记忆，记录运动会、大扫除和每一次小小的胜利。</p>
+          <ul>
+            <li>每月轮换主题展示</li>
+            <li>尊重个人意愿，可随时取下</li>
+            <li>期末整理成电子相册</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band-alt" aria-labelledby="roleTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="tag">Everyone Matters</div>
+        <h2 id="roleTitle">谁在维护班级的公共小0(肉)</h2>
+        <p>公共空间之所以“公共”，是因为它不归属于任何一个岗位。我们设置了轻量的分工，但从不把责任推给某一个人。班级的公共小0(肉)靠八个日常角色轮换运行，每个角色每周只需投入十几分钟。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3><span class="ico" aria-hidden="true">①</span>开门与交接</h3>
+          <p>第一位到的同学负责启用电源与照明，值日生离开前确认关闭。交接写在门口便签上，一句话说明当天异常。</p>
+        </article>
+        <article class="card">
+          <h3><span class="ico" aria-hidden="true">②</span>物资登记员</h3>
+          <p>记录借用与归还，发现消耗过半的物资在当周补给清单中标记，避免临时借不到。</p>
+        </article>
+        <article class="card">
+          <h3><span class="ico" aria-hidden="true">③</span>内容更新员</h3>
+          <p>整理黑板与留言墙，每周更新一次活动预告，让班级的公共小0(肉)始终保持新鲜与秩序。</p>
+        </article>
+        <article class="card">
+          <h3><span class="ico" aria-hidden="true">④</span>卫生与绿植</h3>
+          <p>负责桌面清空、垃圾分类与绿植浇水。角落干净，自习和临时讨论的心情都会好起来。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="activities" aria-labelledby="actTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="tag">Shared Activities</div>
+        <h2 id="actTitle">最近在班级的公共小0(肉)里发生的事</h2>
+        <p>下面的活动都在公共空间内完成，你可以按类别筛选，也可以直接搜索活动名称或关键词。点赞与收藏会保留在当前页面会话中，方便你稍后回看。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="活动类别筛选">
+          <button class="chip active" data-filter="all" type="button">全部</button>
+          <button class="chip" data-filter="读" type="button">阅读</button>
+          <button class="chip" data-filter="赛" type="button">赛事</button>
+          <button class="chip" data-filter="整" type="button">整理</button>
+          <button class="chip" data-filter="议" type="button">议事</button>
+        </div>
+        <div class="search-box">
+          <label class="visually-hidden" for="searchInput" style="position:absolute;left:-9999px">搜索活动</label>
+          <input id="searchInput" type="search" placeholder="搜索活动名称或关键词…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="activityGrid">
+        <article class="activity" data-cat="读">
+          <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=800&q=80"
+               alt="图书角里摆放着同学们共同捐赠的书籍，属于班级的公共小0(肉)阅读区" width="800" height="500" loading="lazy">
+          <div class="activity-body">
+            <div class="activity-meta"><span class="pill">阅读</span><span>12小时前</span></div>
+            <h3>图书角“盲选一本”交换日</h3>
+            <p>每人带一本读过的书，用牛皮纸包好并写下三行推荐语，抽签交换。公共小书架本期新增二十七本。</p>
+            <div class="activity-actions">
+              <button class="act-btn like" type="button" aria-pressed="false">♡ 点赞 <span class="num">68</span></button>
+              <button class="act-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="activity" data-cat="赛">
+          <img src="https://images.unsplash.com/photo-1543007630-9710e4a00a20?auto=format&fit=crop&w=800&q=80"
+               alt="同学们在班级的公共小0(肉)活动区筹备班级友谊赛，桌上摊着赛程表" width="800" height="500" loading="lazy">
+          <div class="activity-body">
+            <div class="activity-meta"><span class="pill alt">赛事</span><span>1天前</span></div>
+            <h3>周末三对三友谊赛筹备</h3>
+            <p>赛程表、饮用水与记分牌收进公共物资柜，赛后由值班组统一归还，公共费用只用了二十三块六。</p>
+            <div class="activity-actions">
+              <button class="act-btn like" type="button" aria-pressed="false">♡ 点赞 <span class="num">54</span></button>
+              <button class="act-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="activity" data-cat="整">
+          <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=800&q=80"
+               alt="教室桌面和书架整理后的样子，体现班级的公共小0(肉)的整洁标准" width="800" height="500" loading="lazy">
+          <div class="activity-body">
+            <div class="activity-meta"><span class="pill">整理</span><span>2天前</span></div>
+            <h3>十分钟桌面清零挑战</h3>
+            <p>每周三午后集体清理桌面，把不属于课表的物品送回公共小0柜或带回家，桌面只留学习必需品。</p>
+            <div class="activity-actions">
+              <button class="act-btn like" type="button" aria-pressed="false">♡ 点赞 <span class="num">41</span></button>
+              <button class="act-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="activity" data-cat="议">
+          <img src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc?auto=format&fit=crop&w=800&q=80"
+               alt="同学们围坐讨论公共事务，为班级的公共小0(肉)议事会提出建议" width="800" height="500" loading="lazy">
+          <div class="activity-body">
+            <div class="activity-meta"><span class="pill alt">议事</span><span>3天前</span></div>
+            <h3>公共小空间议事会</h3>
+            <p>讨论雨伞架位置与插座安全，最终确定把电源线收纳盒固定在北侧墙边，避免绊倒。</p>
+            <div class="activity-actions">
+              <button class="act-btn like" type="button" aria-pressed="false">♡ 点赞 <span class="num">37</span></button>
+              <button class="act-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="activity" data-cat="读">
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=80"
+               alt="晚间自习时同学在班级的公共小0(肉)黑板前记录明日任务" width="800" height="500" loading="lazy">
+          <div class="activity-body">
+            <div class="activity-meta"><span class="pill">阅读</span><span>4天前</span></div>
+            <h3>十分钟晨读接力</h3>
+            <p>每天由一名同学领读并推荐一句摘录，贴在黑板右侧的摘抄区，一周后汇总成班级小册。</p>
+            <div class="activity-actions">
+              <button class="act-btn like" type="button" aria-pressed="false">♡ 点赞 <span class="num">29</span></button>
+              <button class="act-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="activity" data-cat="整">
+          <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=800&q=80"
+               alt="同学在记录班级的公共小0(肉)物资借还登记表" width="800" height="500" loading="lazy">
+          <div class="activity-body">
+            <div class="activity-meta"><span class="pill">整理</span><span>6天前</span></div>
+            <h3>月度物资盘点</h3>
+            <p>核对胶带、板擦、延长线与急救包用量，补齐消耗品，并把过期物品移出公共柜。</p>
+            <div class="activity-actions">
+              <button class="act-btn like" type="button" aria-pressed="false">♡ 点赞 <span class="num">33</span></button>
+              <button class="act-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint" hidden>没有找到匹配的活动，试试换一个关键词或选择“全部”。</p>
+    </div>
+  </section>
+
+  <section class="band-alt" aria-labelledby="valueTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="tag">Why It Works</div>
+        <h2 id="valueTitle">为什么值得投入一个公共小角落</h2>
+        <p>班级的公共小0(肉)的价值并不在物品本身，而在于它把隐性的集体劳动显性化。当一个班能清楚看到“谁在用、谁在补、谁在记”，协作就会从被动应付变成日常习惯，公共事务也不再依赖某位热心同学的无限付出。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>降低沟通成本</h3>
+          <p>物品有位置、信息有分区、责任有轮值，临时找东西或反复询问的情况明显减少，班会时间能留给真正需要讨论的问题。</p>
+        </article>
+        <article class="card">
+          <h3>培养公共意识</h3>
+          <p>每位同学都在同一份表格上写下名字，公共空间从“教室的一部分”变成“大家的作品”，爱惜与维护成为自然反应。</p>
+        </article>
+        <article class="card">
+          <h3>留下可复用的经验</h3>
+          <p>盘点表、值班表与活动流程可以移交给下一届，班级的公共小0(肉)因此积累出属于自己的、可传承的使用手册。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" aria-labelledby="processTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="tag">How to Start</div>
+        <h2 id="processTitle">四步搭建属于你们班的公共小空间</h2>
+        <p>不需要大预算，也不需要推翻现有布局。按下面的顺序推进，两周之内就能让班级的公共小0(肉)进入稳定运行状态。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <h3>选定角落</h3>
+          <p>挑一处采光良好、动线不冲突的墙边或窗台，画出边界，确认不会影响通行与消防通道。</p>
+        </li>
+        <li>
+          <h3>列清单定物资</h3>
+          <p>先盘点全班已有的公共物品，再补充三到五件高频缺口，写下编号与最低库存提醒。</p>
+        </li>
+        <li>
+          <h3>排值班表</h3>
+          <p>以小组为单位轮值，每组一周，明确开门、登记、整理与关闭四件事，交接写在便签上。</p>
+        </li>
+        <li>
+          <h3>每月复盘</h3>
+          <p>月末用十分钟回顾清单与活动记录，删掉用不上的规则，补上真正需要的补丁。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="band-alt" aria-labelledby="voiceTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="tag">Voices</div>
+        <h2 id="voiceTitle">同学们怎么说班级的公共小0(肉)</h2>
+        <p>这些都是日常使用后的真实感受，来自不同班级的值日生、图书角负责人和临时借用者。</p>
+      </div>
+      <div class="voices">
+        <article class="voice">
+          <p>“以前找胶带要问一圈人，现在柜门上一张表就解决了。最明显的变化是没有人再私藏剪刀了。”</p>
+          <footer><span class="avatar" aria-hidden="true">林</span><span>高二(3)班 物资登记员</span></footer>
+        </article>
+        <article class="voice">
+          <p>“黑板分区以后，值日提醒和失物招领不再互相覆盖。公共小角落让早上第一节课前安静了很多。”</p>
+          <footer><span class="avatar" aria-hidden="true">周</span><span>高一(7)班 内容更新员</span></footer>
+        </article>
+        <article class="voice">
+          <p>“我最喜欢的是留言墙。期末把便利贴整理成电子册，翻看的时候真的会被这个班的温柔打动。”</p>
+          <footer><span class="avatar" aria-hidden="true">许</span><span>高三(1)班 班长</span></footer>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="checkTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="tag">Weekly Checklist</div>
+        <h2 id="checkTitle">每周五件小事，让公共空间不积灰</h2>
+        <p>把这五件事写进值日表，任何一位同学都能在十分钟内完成，班级的公共小0(肉)就能一直保持可用状态。</p>
+      </div>
+      <ul class="checklist">
+        <li><b>01</b><span>清空桌面与边角，把非学习用品收回个人储物盒，公共区域只留本周需要的物品。</span></li>
+        <li><b>02</b><span>核对物资借还记录，标记消耗过半的胶带、板擦与饮用水，加入本周补给清单。</span></li>
+        <li><b>03</b><span>更新黑板预告区，写清下周活动时间、地点与负责人，旧内容拍照留档后擦除。</span></li>
+        <li><b>04</b><span>给绿植补水，检查插座与线材是否有破损或缠绕，发现问题当天反馈。</span></li>
+        <li><b>05</b><span>整理留言墙，取下已经过期的通知，替换为当月主题，保持画面清爽有序。</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq" class="band-alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="tag">FAQ</div>
+        <h2 id="faqTitle">关于班级的公共小0(肉)的常见问题</h2>
+        <p>以下是同学们在启动阶段最常提出的疑问，点击问题即可展开查看回答。</p>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>公共空间占用教室位置会不会影响学习？</summary>
+          <p>只要控制在靠墙一臂范围内、不遮挡走道与黑板视线，就不会影响日常学习。我们建议优先选择窗台下方或后墙角落，并把柜体高度控制在一米以内，既实用又不压迫。</p>
+        </details>
+        <details>
+          <summary>物资损耗由谁承担，会不会产生纠纷？</summary>
+          <p>日常消耗品按班级公共经费或自愿补充的方式处理，贵重器材采用登记借用制。关键是公开透明：借还记录与盘点结果都贴在柜门内侧，任何人可随时查看。</p>
+        </details>
+        <details>
+          <summary>如果班委更换或者学期结束，规则会不会无人接续？</summary>
+          <p>我们建议把流程写成一页纸的《公共小空间手册》，与值班表、盘点表一起放进固定文件夹。学期末由当届负责人向下一届交接，班级的公共小0(肉)才能真正延续。</p>
+        </details>
+        <details>
+          <summary>不擅长整理的同学如何参与？</summary>
+          <p>参与方式并不限于收拾。愿意画画可以设计标签，愿意写字的可以负责黑板更新，愿意跑腿的负责补给。公共事务本来就该有适合每个人的入口。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="joinTitle">从今天开始，为班级添一处公共小0(肉)</h2>
+        <p>带上你的班牌、便利贴和一点点耐心，把班级的公共小0(肉)搭建起来。我们提供可直接复用的清单、值班模板与活动记录表，也欢迎你把本班的新做法反馈回来。</p>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="#activities" style="background:#fff;color:var(--brand)">查看共享活动</a>
+          <button class="btn btn-ghost" id="shareBtn" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>班级的公共小0(肉)</h3>
+        <p>关注班集体共享空间与公共文化建设，提供可落地的物资管理、活动组织与值班流程参考，让每一处班级小角落都被认真对待。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">认识空间</a></li>
+          <li><a href="#activities">共享活动</a></li>
+          <li><a href="#process">参与流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li><a href="#join">申请班级试点</a></li>
+          <li><a href="#voice">查看同学声音</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 班级的公共小0(肉) · 班集体共享空间实践</span>
+      <span>内容更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "班级的公共小0(肉)",
+  "description": "班级的公共小0(肉)是班集体共享活动与集体文化的实践空间，提供黑板布置、班级活动、公共物资与集体记忆管理方案。",
+  "url": "https://example.com/banji-gonggong-xiao0rou",
+  "inLanguage": "zh-CN",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/banji-gonggong-xiao0rou?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "班级的公共小0(肉)",
+  "url": "https://example.com/banji-gonggong-xiao0rou",
+  "description": "推广班级公共空间共享机制，帮助班集体建立可持续的公共物资与活动管理模式。"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "公共空间占用教室位置会不会影响学习？",
+      "acceptedAnswer": {"@type": "Answer", "text": "控制在靠墙一臂范围内、不遮挡走道与黑板视线即可，建议优先选择窗台下方或后墙角落，柜体高度一米以内。"}
+    },
+    {
+      "@type": "Question",
+      "name": "物资损耗由谁承担，会不会产生纠纷？",
+      "acceptedAnswer": {"@type": "Answer", "text": "日常消耗品按班级公共经费或自愿补充处理，贵重器材登记借用，借还记录与盘点结果公开贴在柜门内侧。"}
+    },
+    {
+      "@type": "Question",
+      "name": "如果班委更换或者学期结束，规则会不会无人接续？",
+      "acceptedAnswer": {"@type": "Answer", "text": "把流程写成一页纸的手册，与值班表、盘点表一起放进固定文件夹，学期末由当届负责人向下一届交接。"}
+    },
+    {
+      "@type": "Question",
+      "name": "不擅长整理的同学如何参与？",
+      "acceptedAnswer": {"@type": "Answer", "text": "参与方式包括设计标签、更新黑板、负责补给等，公共事务应有适合每个人的入口。"}
+    }
+  ]
+}
+</script>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById("navToggle");
+  var primaryNav = document.getElementById("primaryNav");
+
+  function closeNav() {
+    primaryNav.classList.remove("open");
+    navToggle.setAttribute("aria-expanded", "false");
+  }
+  navToggle.addEventListener("click", function () {
+    var open = primaryNav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  primaryNav.addEventListener("click", function (e) {
+    if (e.target.tagName === "A") closeNav();
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") closeNav();
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(primaryNav.querySelectorAll("a"));
+  var sections = navLinks
+    .map(function (a) { return document.querySelector(a.getAttribute("href")); })
+    .filter(Boolean);
+
+  function setActive() {
+    var scrollY = window.pageYOffset + 140;
+    var current = sections[0];
+    sections.forEach(function (s) {
+      if (s.offsetTop <= scrollY) current = s;
+    });
+    navLinks.forEach(function (a) {
+      a.classList.toggle("active", current && a.getAttribute("href") === "#" + current.id);
+    });
+  }
+  window.addEventListener("scroll", setActive, { passive: true });
+  setActive();
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      toast.classList.remove("show");
+    }, 2200);
+  }
+
+  /* ---------- 活动过滤 + 搜索 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll(".chip"));
+  var activities = Array.prototype.slice.call(document.querySelectorAll("#activityGrid .activity"));
+  var searchInput = document.getElementById("searchInput");
+  var emptyHint = document.getElementById("emptyHint");
+  var activeFilter = "all";
+
+  function applyFilter() {
+    var keyword = (searchInput.value || "").trim().toLowerCase();
+    var visible = 0;
+    activities.forEach(function (card) {
+      var catOk = activeFilter === "all" || card.getAttribute("data-cat") === activeFilter;
+      var text = card.textContent.toLowerCase();
+      var keyOk = !keyword || text.indexOf(keyword) !== -1;
+      var show = catOk && keyOk;
+      card.hidden = !show;
+      if (show) visible++;
+    });
+    emptyHint.hidden = visible !== 0;
+  }
+
+  chips.forEach(function (chip) {
+    chip.addEventListener("click", function () {
+      chips.forEach(function (c) { c.classList.remove("active"); });
+      chip.classList.add("active");
+      activeFilter = chip.getAttribute("data-filter");
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener("input", applyFilter);
+  searchInput.addEventListener("search", applyFilter);
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.querySelectorAll(".act-btn.like").forEach(function (btn) {
+    var numEl = btn.querySelector(".num");
+    var base = parseInt(numEl.textContent, 10);
+
+    btn.addEventListener("click", function () {
+      var liked = btn.classList.toggle("liked");
+      btn.setAttribute("aria-pressed", liked ? "true" : "false");
+      numEl.textContent = liked ? base + 1 : base;
+      showToast(liked ? "已点赞，感谢你的支持" : "已取消点赞");
+    });
+  });
+
+  document.querySelectorAll(".act-btn.save").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var saved = btn.classList.toggle("saved");
+      btn.setAttribute("aria-pressed", saved ? "true" : "false");
+      btn.textContent = saved ? "★ 已收藏" : "☆ 收藏";
+      showToast(saved ? "已加入收藏" : "已取消收藏");
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  var shareBtn = document.getElementById("shareBtn");
+  if (shareBtn) {
+    shareBtn.addEventListener("click", function () {
+      var url = window.location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function () {
+          showToast("页面链接已复制到剪贴板");
+        }).catch(function () {
+          showToast("复制失败，请手动复制地址栏链接");
+        });
+      } else {
+        var tmp = document.createElement("textarea");
+        tmp.value = url;
+        tmp.style.position = "fixed";
+        tmp.style.opacity = "0";
+        document.body.appendChild(tmp);
+        tmp.select();
+        try {
+          document.execCommand("copy");
+          showToast("页面链接已复制到剪贴板");
+        } catch (err) {
+          showToast("复制失败，请手动复制地址栏链接");
+        }
+        document.body.removeChild(tmp);
+      }
+    });
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById("toTop");
+  window.addEventListener("scroll", function () {
+    toTop.classList.toggle("show", window.pageYOffset > 420);
+  }, { passive: true });
+
+  toTop.addEventListener("click", function () {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+})();
+</script>
+</body>
+  </html>
